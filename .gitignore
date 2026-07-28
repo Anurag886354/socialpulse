@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Environment
+.env
+
+# Build outputs
+client/dist/
+
+# Server uploads
+server/uploads/images/*
+server/uploads/videos/*
+!server/uploads/images/.gitkeep
+!server/uploads/videos/.gitkeep
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
